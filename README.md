@@ -89,9 +89,9 @@ As I stated earlier, I used Onshape to design Top and Bottom Case & also the key
 
 # Bill of Materials
 
-| # | Component | Order Qty | Pieces | Unit | Unit Price (USD) | Subtotal (USD) | Friend | Link |
+| # | Component | Order Qty | Pieces | Unit | Unit Price (USD) | Subtotal (USD) | Supplier | Link |
 |---:|---|---:|---:|---|---:|---:|---|---|
-| 1 | Gateron G Pro 3.0 Switch - Brown (Tactile) | 1 | 10 | Pack of 10 | 2.13 | 2.13 | Meckeys | [Link](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/?attribute_pa_switch-variation=gateron-brown) |
+| 1 | Gateron G Pro 3.0 Switch - Brown (Tactile) | 1 | 10 | Pack of 10 | 2.13 | 2.13 | Friend | [Link](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/?attribute_pa_switch-variation=gateron-brown) |
 | 2 | SK6812 MINI-E RGB LED (OPSCO; SKU E9974) | 10 | 10 | Each | 0.0920 | 0.92 | ETStore | [Link](https://www.etstore.in/products/e9974) |
 | 3 | Hongyan EC11A5EA Rotary Encoder, Plastic Handle 16.5mm | 1 | 1 | Each | 0.59 | 0.59 | Robu.in | [Link](https://robu.in/product/hongyan-ec11a5ea-plastic-handle-16-5mm/) |
 | 4 | SMD Tactile Switch 6x6mm (TSD003A06018A02) | 2 | 2 | Each | 0.01| 0.02| Friend | [Link](https://robu.in/product/tsd003a06018a02-bzcn-6mm-6mm-50ma-round-button-standing-paste-6mm-180gf-12v-smd-tactile-switches-rohs/) |
