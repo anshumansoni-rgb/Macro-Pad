@@ -89,7 +89,7 @@ As I stated earlier, I used Onshape to design Top and Bottom Case & also the key
 
 # Bill of Materials
 
-| # | Component | Order Qty | Pieces | Unit | Unit Price (USD) | Subtotal (USD) | Supplier | Link |
+| # | Component | Order Qty | Pieces | Unit | Unit Price (USD) | Subtotal (USD) | Friend | Link |
 |---:|---|---:|---:|---|---:|---:|---|---|
 | 1 | Gateron G Pro 3.0 Switch - Brown (Tactile) | 1 | 10 | Pack of 10 | 2.13 | 2.13 | Meckeys | [Link](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/?attribute_pa_switch-variation=gateron-brown) |
 | 2 | SK6812 MINI-E RGB LED (OPSCO; SKU E9974) | 10 | 10 | Each | 0.0920 | 0.92 | ETStore | [Link](https://www.etstore.in/products/e9974) |
