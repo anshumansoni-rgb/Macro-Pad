@@ -1,0 +1,13 @@
+Item,Component,Order Qty,Pieces,Unit,Unit Price (USD),Subtotal (USD),Supplier,URL
+1,Gateron G Pro 3.0 Switch - Brown (Tactile),1,10,Pack of 10,2.13,2.13,Meckeys,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/?attribute_pa_switch-variation=gateron-brown
+2,SK6812 MINI-E RGB LED (OPSCO; SKU E9974),10,10,Each,0.0920,0.92,ETStore,https://www.etstore.in/products/e9974
+3,"Hongyan EC11A5EA Rotary Encoder, Plastic Handle 16.5mm",1,1,Each,0.59,0.59,Robu.in,https://robu.in/product/hongyan-ec11a5ea-plastic-handle-16-5mm/
+4,SMD Tactile Switch 6x6mm (TSD003A06018A02),2,2,Each,0.00,0.00,Friend,https://robu.in/product/tsd003a06018a02-bzcn-6mm-6mm-50ma-round-button-standing-paste-6mm-180gf-12v-smd-tactile-switches-rohs/
+5,Raspberry Pi Pico W,1,1,Each,7.47,7.47,Robu.in,https://robu.in/product/raspberry-pi-pico-w/
+6,Resistor 100 ohm 1% 0805 (CRCW0805100RFKEAHP),8,8,Each,0.0375,0.30,Robu.in,https://robu.in/product/crcw0805100rfkeahp-vishay-smd-chip-resistor-100-ohm-%c2%b1-1-500-mw-0805-2012-metric-thick-film-pulse-proof-high-power/
+7,Capacitor 100nF 100V X7R 0805 (CC0805KKX7R0BB104),8,8,Each,0.00,0.00,Friend,https://robu.in/product/cc0805kkx7r0bb104-yageo-100v-100nf-x7r-%c2%b110-0805-multilayer-ceramic-capacitors-mlcc-smd-smt-rohs/
+8,Switching Diode 1N4148W SOD-123,8,8,Each,0.00,0.00,Friend,https://robu.in/product/1n4148w-slkor-75v-1v-4ns-150ma-sod-123-switching-diodes-rohs/
+9,3D Printed Case,1,1,Each,9.00,9.00,#printing-legion,
+10,PCB Manufacturing,1,,Order,37.93,37.93,CuCircuits,https://cucircuits.com/pcb-manufacturing
+11,SmartElex 2 inch IPS TFT LCD Module,1,1,Each,9.71,9.71,Robu.in,https://robu.in/product/smartelex-2-inch-ips-tft-lcd-module/
+,Total,,,,,68.05,,
