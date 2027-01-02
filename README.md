@@ -16,12 +16,12 @@ The PCB schematics and the layout was made using EasyEDA Pro since it was the ea
 QMK was used for making the firmware, which was also suggested by many fellow hackclubbers for this project since it is the easiest in terms of writing a firmware for a keyboard/macro pad and does not involve much knowledge of coding, though I still understood the process through multiple guides online which were published by Forge itself, and other programs of Hack Club. YouTube guides were also a major help in this process and without these sources, it would have been impossible to create an all inclusive Macro Pad.
 
 ## Guide to Repository:
-3D Models/ - 3D-printable case files and PCB/case models.
-Firmware/ - Macro Pad codes which was done though QMK
-Production/ - Production-ready files, everything you need without needing to look through any of the source material, including the Gerbers, top and bottom 3D printable casefiles
-Pictures/ - Photos and images showing the PCB and CAD during development.
-src/ - Contains all the source files for the PCB and CAD
-BOM.csv/ - Bill of materials with the components and estimated prices.
+- 3D Models/ - 3D-printable case files and PCB/case models.
+- Firmware/ - Macro Pad codes which was done though QMK
+- Production/ - Production-ready files, everything you need without needing to look through any of the source material, including the Gerbers, top and bottom 3D printable casefiles
+- Pictures/ - Photos and images showing the PCB and CAD during development.
+- src/ - Contains all the source files for the PCB and CAD
+- BOM.csv/ - Bill of materials with the components and estimated prices.
 
 ## Replication Steps:
 - Download the gerber files from the repo inside the production folder and upload them in your preferred PCB manufacturer to get the option to choose your board type and know the estimate cost of buying the PCB
